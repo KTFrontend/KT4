@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Контакты — LUMINA</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">LUMINA</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="portfolio.html">Портфолио</a></li>
+      <li><a href="contacts.html" class="active">Контакты</a></li>
+    </ul>
+    <div class="nav-hamburger">&#9776;</div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Свяжитесь с нами</span>
+      <h1>Контакты</h1>
+      <p>Расскажите нам о своём проекте — мы ответим в течение 24 часов.</p>
+    </div>
+  </section>
+
+  <div class="contacts-layout">
+
+    <div class="contact-info">
+      <h2>Давайте создадим что‑то прекрасное вместе</h2>
+      <p>Мы работаем с частными клиентами, семьями и бизнесом. Напишите нам или позвоните — обсудим ваш проект и подберём удобное время для съёмки.</p>
+
+      <div class="contact-details">
+
+        <div class="contact-item">
+          <div class="icon">✦</div>
+          <div>
+            <strong>Адрес</strong>
+            ул. Тверская 12, Москва, Россия
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon">✉</div>
+          <div>
+            <strong>Email</strong>
+            <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e189848d8d8ea18d948c888f80cf92959485888e">[email&#160;protected]</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon">✆</div>
+          <div>
+            <strong>Телефон</strong>
+            +7 (495) 123-45-67
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon">◷</div>
+          <div>
+            <strong>Часы работы</strong>
+            Пн–Сб: 10:00–19:00
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h3>Отправить запрос</h3>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Имя</label>
+          <input type="text" placeholder="Ваше имя"/>
+        </div>
+        <div class="form-group">
+          <label>Телефон</label>
+          <input type="tel" placeholder="+995 ___"/>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="your@email.com"/>
+      </div>
+
+      <div class="form-group">
+        <label>Тип съёмки</label>
+        <select>
+          <option value="">Выберите услугу</option>
+          <option>Портретная съёмка</option>
+          <option>Свадебная фотография</option>
+          <option>Коммерческая съёмка</option>
+          <option>Репортаж</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Сообщение</label>
+        <textarea placeholder="Расскажите о вашем проекте — дата, место, пожелания..."></textarea>
+      </div>
+
+      <button class="btn btn-primary btn-full" onclick="handleSubmit(event)">Отправить</button>
+
+      <p id="form-msg" style="display:none; margin-top:1rem; font-size:.85rem; color:var(--accent); text-align:center;">
+        ✓ Спасибо! Мы свяжемся с вами в ближайшее время.
+      </p>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">LUMINA</span>
+      <p>© 2026 Фотостудия LUMINA · Москва, Россия</p>
+      <nav class="footer-nav">
+        <a href="index.html">Главная</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scr

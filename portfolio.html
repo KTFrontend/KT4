@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Портфолио — LUMINA</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">LUMINA</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="portfolio.html" class="active">Портфолио</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+    <div class="nav-hamburger">&#9776;</div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Наши работы</span>
+      <h1>Портфолио</h1>
+      <p>Избранные проекты — портреты, свадьбы, коммерческие съёмки и репортажи.</p>
+    </div>
+  </section>
+
+  <div class="filter-bar">
+    <button class="filter-btn active">Все</button>
+    <button class="filter-btn">Портреты</button>
+    <button class="filter-btn">Свадьбы</button>
+    <button class="filter-btn">Коммерческое</button>
+    <button class="filter-btn">Репортаж</button>
+  </div>
+
+  <div class="portfolio-grid container">
+
+    <div class="portfolio-item">
+      <div class="img-fill c1">💍</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Анна и Давид</h4>
+          <span>Свадьба · 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c2">🤍</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Лика — портрет</h4>
+          <span>Портрет · 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c3">🏢</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Brand: Kintsuri</h4>
+          <span>Коммерческое · 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c4">🎤</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>TEDx Tbilisi</h4>
+          <span>Репортаж · 2023</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c5">👨‍👩‍👧</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Семья Михелидзе</h4>
+          <span>Портрет · 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c6">💐</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Нино и Гиорги</h4>
+          <span>Свадьба · 2023</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c7">🍽️</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Restaurant Menu</h4>
+          <span>Коммерческое · 2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c8">🎭</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Tbilisi Art Week</h4>
+          <span>Репортаж · 2023</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <div class="img-fill c9">🌸</div>
+      <div class="overlay">
+        <div class="overlay-text">
+          <h4>Марине — портрет</h4>
+          <span>Портрет · 2024</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">LUMINA</span>
+      <p>© 2026 Фотостудия LUMINA · Москва, Россия</p>
+      <nav class="footer-nav">
+        <a href="index.html">Главная</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
